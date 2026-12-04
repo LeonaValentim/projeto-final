@@ -11,7 +11,7 @@ function resolverApiUrl() {
   if (Platform.OS === 'web' && typeof window !== 'undefined' && window.location?.hostname) {
     const host = window.location.hostname;
     if (host !== 'localhost' && host !== '127.0.0.1') {
-      return ENV_API_URL.replace(/localhost|127\.0\.0\.1/, host);
+      return '/api';
     }
     return ENV_API_URL;
   }
